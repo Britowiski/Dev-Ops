@@ -1,0 +1,12 @@
+# Ignorar pastas ocultas do Terraform
+.terraform/
+
+# Ignorar arquivos de trava de dependência
+.terraform.lock.hcl
+
+# Ignorar o "cérebro" do Terraform (MUITO IMPORTANTE)
+*.tfstate
+*.tfstate.backup
+
+# Ignorar chaves caso você crie arquivos .pem ou .pub depois
+*.pem
