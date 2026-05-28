@@ -1,4 +1,3 @@
-# Buscando a imagem mais recente do Ubuntu 22.04 direto da AWS
 data "aws_ami" "ubuntu" {
   most_recent = true
 
@@ -12,6 +11,6 @@ data "aws_ami" "ubuntu" {
     values = ["hvm"]
   }
 
-  # Esse número é o ID oficial da Canonical (empresa dona do Ubuntu)
+  
   owners = ["099720109477"] 
 }
